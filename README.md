@@ -1,6 +1,6 @@
 # Roshan Begum — Software & Engineering Portfolio
 
-A responsive personal portfolio for Roshan Begum, a BSc (Hons) Software Engineering student at Birmingham City University.
+A  personal portfolio for Roshan Begum, a BSc (Hons) Software Engineering student at Birmingham City University.
 
 ## Focus
 - Software engineering and practical problem solving
@@ -9,10 +9,9 @@ A responsive personal portfolio for Roshan Begum, a BSc (Hons) Software Engineer
 - Accessible technology and personal software projects
 
 ## Featured work
-- **Lap Delta** — a Formula Student lap-timing and comparison concept. The portfolio describes the Python simulation and architecture work as in development.
+- **Lap Delta** — a Formula Student lap timing and comparison concept. The portfolio describes the Python simulation and architecture work as in development.
 - **JARVIS** — a personal assistant project exploring a SwiftUI interface and Python backend.
 - **Wearable wellbeing device** — an early concept exploring accessible monitoring and alerting.
-- **Smart security system** — an Arduino door/window security simulation.
 - **Moodify** — a mood-based music app concept.
 
 Project descriptions distinguish concepts, simulations and work in progress from completed products.
