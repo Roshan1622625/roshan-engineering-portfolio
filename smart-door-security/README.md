@@ -35,10 +35,10 @@ Where:
 - `W`: window-open input
 - `Y`: alarm output
 
-## Files
+## Source file
 - [Arduino sketch](smart-door-security.ino)
-- [PowerPoint presentation](presentation/Smart-Window-Door-Security-System.pptx)
-- [Tinkercad circuit screenshot](images/tinkercad-circuit.webp)
+
+The original PowerPoint presentation and Tinkercad circuit screenshot are supporting project evidence and will be added to this folder separately.
 
 ## Tinkercad prototype
 [Open the Tinkercad simulation](https://www.tinkercad.com/things/0hhD9KALjou/editel?returnTo=%2Fusers%2FcOUP61fmIVY&sharecode=ZyyPuEYSYLJ-fd7WQo1k_b8z097_NI8szJwfG3HN9A8)
