@@ -14,8 +14,6 @@ A  personal portfolio for Roshan Begum, a BSc (Hons) Software Engineering studen
 - **Wearable wellbeing device** — an early concept exploring accessible monitoring and alerting. [Case study](wearable.html).
 - **Smart security system** — an Arduino-based door and window security simulation. [Case study](smart-security.html).
 - **Moodify** — a mood-based music app concept. [Case study](moodify.html).
-- **ULTRON: TERMINATION** — a 3D survival horror game in development using Godot. [Case study](ultron.html).
-
 Project descriptions distinguish concepts, simulations and work in progress from completed products.
 
 ## Run locally
